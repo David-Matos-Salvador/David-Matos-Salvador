@@ -6,7 +6,7 @@
 
 I work across agentic engineering and application development, with a focus on practical systems, user-controlled context, and clear verification.
 
-[Portfolio](https://davidmatos.lat) · [LinkedIn](https://www.linkedin.com/in/victor-david-m-1b77a718b/) · [Email me on LinkedIn](https://www.linkedin.com/in/victor-david-m-1b77a718b/)
+[Portfolio](https://davidmatos.lat) · [LinkedIn](https://www.linkedin.com/in/victor-david-m-1b77a718b/)
 
 ---
 
