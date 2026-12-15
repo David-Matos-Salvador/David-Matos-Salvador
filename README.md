@@ -12,10 +12,10 @@ I build and document practical systems where agents use tools, work with real ap
 
 ## Selected work
 
-- [Agentic Engineering Tutorial](https://github.com/David-Matos-Salvador/Agentic-Engineering-Tutorial) — a runnable incident-response demo with specialist agents, human-approved rollback, and post-action verification.
-- [Universal Context](https://github.com/David-Matos-Salvador/universal-context) — an independent proof of concept for user-controlled memory shared by AI clients through MCP. *(Private while the project is prepared for release.)*
 - [Chat IA](https://github.com/David-Matos-Salvador/chat-ia) — a Windows desktop AI client built with Tauri, Rust, React, and TypeScript, with local history and credential storage.
 - [Skills](https://github.com/David-Matos-Salvador/skills) — reusable instructions for AI agents and compatible clients.
+- [Agentic Engineering Tutorial](https://github.com/David-Matos-Salvador/Agentic-Engineering-Tutorial) — my adaptation of [Pavan Belagatti's open incident-response tutorial](https://github.com/pavanbelagatti/Agentic-Engineering-Tutorial), extended with a runnable demo, human-approved rollback, and post-action verification.
+- [Universal Context](https://github.com/David-Matos-Salvador/universal-context) — an independent proof of concept for user-controlled memory shared by AI clients through MCP. *(Private while the project is prepared for release.)*
 
 ## How I work
 
