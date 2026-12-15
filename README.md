@@ -19,7 +19,7 @@ I work across agentic engineering and application development, with a focus on p
 ## Featured projects
 
 ### [Universal Context](https://github.com/David-Matos-Salvador/universal-context)
-An independent proof of concept for a **user-controlled context hub**: Codex and Hermes share memory through MCP. Save, search, and delete flows are verified with synthetic test notes. The project explores agent memory and context portability; it does not claim standards conformance.
+An independent proof of concept for a **user-controlled context hub**: Codex and Hermes share memory through MCP. Save, search, and delete flows are verified with synthetic test notes. Its next research direction is portable, directly editable context files, with an open roadmap for feedback and contributions. It does not claim standards conformance.
 
 **MCP · AI agents · agent memory · context portability · local-first**
 
