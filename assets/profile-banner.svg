@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="440" viewBox="0 0 1600 440" role="img" aria-labelledby="title desc">
+<title id="title">David Matos Salvador — AI agents and interoperable context</title>
+<desc id="desc">A vivid dark technical landscape with a connected context node at its center, surrounded by smaller AI agent nodes.</desc>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#090d1a"/><stop offset=".55" stop-color="#121331"/><stop offset="1" stop-color="#071d28"/></linearGradient>
+  <linearGradient id="shine" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#a5ff3f"/><stop offset=".48" stop-color="#39e7f5"/><stop offset="1" stop-color="#a48aff"/></linearGradient>
+  <radialGradient id="halo"><stop stop-color="#39e7f5" stop-opacity=".35"/><stop offset="1" stop-color="#39e7f5" stop-opacity="0"/></radialGradient>
+  <filter id="glow"><feGaussianBlur stdDeviation="7" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  <pattern id="grid" width="44" height="44" patternUnits="userSpaceOnUse"><path d="M44 0H0V44" fill="none" stroke="#8ca4ff" stroke-opacity=".09" stroke-width="1"/></pattern>
+</defs>
+<rect width="1600" height="440" rx="32" fill="url(#bg)"/><rect width="1600" height="440" rx="32" fill="url(#grid)"/>
+<ellipse cx="1240" cy="218" rx="340" ry="280" fill="url(#halo)"/>
+<g fill="none" stroke="url(#shine)" stroke-opacity=".55" stroke-width="2">
+  <path d="M1064 100 1220 204 1420 92M1064 335l156-131 202 132M1220 204l-5-150m5 150 150-4m-150 4 3 160"/>
+  <path d="M1155 123 1220 204 1307 127M1220 204l-93 83m93-83 102 87" stroke-opacity=".3"/>
+</g>
+<g filter="url(#glow)" stroke="url(#shine)">
+  <circle cx="1220" cy="204" r="52" fill="#0c1c2a" stroke-width="3"/>
+  <circle cx="1064" cy="100" r="18" fill="#121331" stroke-width="3"/>
+  <circle cx="1420" cy="92" r="22" fill="#121331" stroke-width="3"/>
+  <circle cx="1064" cy="335" r="21" fill="#121331" stroke-width="3"/>
+  <circle cx="1422" cy="337" r="17" fill="#121331" stroke-width="3"/>
+  <circle cx="1215" cy="54" r="13" fill="#121331" stroke-width="2"/>
+  <circle cx="1218" cy="365" r="14" fill="#121331" stroke-width="2"/>
+  <circle cx="1370" cy="200" r="14" fill="#121331" stroke-width="2"/>
+</g>
+<g fill="#eaf6ff" font-family="Inter,Segoe UI,Arial,sans-serif">
+  <text x="1220" y="211" text-anchor="middle" font-size="22" font-weight="700" letter-spacing="3">UC</text>
+  <text x="1219" y="42" text-anchor="middle" font-size="10" letter-spacing="2" fill="#b9ceff">AGENTS</text>
+</g>
+<path d="M110 117h78" stroke="#a5ff3f" stroke-width="4" stroke-linecap="round"/>
+<text x="110" y="189" fill="#f3f6ff" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="55" font-weight="750" letter-spacing="1">DAVID MATOS SALVADOR</text>
+<text x="112" y="239" fill="#c8d5f2" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="24" letter-spacing="2">AI AGENTS  ·  MCP  ·  INTEROPERABLE CONTEXT</text>
+<text x="112" y="290" fill="#91a1c6" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="18">Engineering practical systems where agents share context under user control.</text>
+<g font-family="Inter,Segoe UI,Arial,sans-serif" font-size="13" font-weight="700" letter-spacing="1">
+ <rect x="110" y="330" width="142" height="36" rx="18" fill="#a5ff3f"/><text x="181" y="353" text-anchor="middle" fill="#101521">BUILD</text>
+ <rect x="264" y="330" width="142" height="36" rx="18" fill="#111b32" stroke="#39e7f5"/><text x="335" y="353" text-anchor="middle" fill="#8ef4ff">CONNECT</text>
+ <rect x="418" y="330" width="142" height="36" rx="18" fill="#111b32" stroke="#a48aff"/><text x="489" y="353" text-anchor="middle" fill="#c7b8ff">VERIFY</text>
+</g>
+</svg>
